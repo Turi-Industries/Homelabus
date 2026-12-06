@@ -27,7 +27,7 @@ p256 = { version = "0.14", default-features = false, features = ["arithmetic"] }
 # On rand_core 0.6, as `rsa` 0.9 is: a seeded key is derived through both, and a
 # newer ChaCha20Rng does not reach rsa's traits.
 rand_chacha = "0.3"
-rsa = "0.9"
+rsa = "0.10"
 
 [lints]
 workspace = true
